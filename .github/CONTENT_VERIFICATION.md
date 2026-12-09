@@ -1,5 +1,14 @@
 # Portfolio content verification
 
+## Current CV refresh, 9 December 2026
+
+- Compared the full text and embedded links of `public/Amrit_Gopinath_CV.pdf` with the website. The homepage now links directly to this supplied file.
+- Replaced the Classical Tamil paper's ICON submission status with `Preprint` and `arXiv:2609.04755` in the publication and internship entries. Both paper links now use [the arXiv record](https://arxiv.org/abs/2609.04755), which confirms the title, first authorship, September 2026 date, corpus size, control-based findings, and word-order result. Earlier ICON status notes below are historical.
+- Updated the model-introspection description to include the falsifiable capability hierarchy and the Tamil descriptions to include inflated canonical correlation and overfitting. Retained previously verified metrics and other work that the new CV does not contradict.
+- Added information retrieval to research interests, June 2028 expected graduation, the AI/ML honours degree wording, and all three club roles. Replaced the older GPA award positions with the current CV's first- and second-year scholarship statement. These personal academic and club details are sourced from the supplied CV.
+- Kept the existing verified MediaEval 2026 code link; the supplied CV still links its MediaEval 2026 code label to the 2025 repository. The supplied PDF is unchanged.
+- Validation: `npm.cmd run build` and `git diff --check` passed. Generated pages contain the new CV link, both Tamil arXiv links, and the updated foundation details, with no ICON submission status or old Tamil paper link. All generated internal targets resolve, and the built CV is byte-for-byte identical to the supplied PDF.
+
 Checked on 31 October 2026 against the newly supplied `Amrit_Gopinath_Research_CV.pdf`, primary papers, the internship certificate, and source repositories. This is a content and link audit, not an independent reproduction of the experiments.
 
 ## Changes supported by inspected sources

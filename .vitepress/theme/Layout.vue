@@ -31,7 +31,7 @@ onMounted(() => applyTheme((localStorage.getItem('theme') as 'light' | 'dark') |
 
 			<section class="section panel home-experience"><div class="section-label"><span>02</span> Research experience</div><div class="home-split"><div><h2>{{ experience[0].title }}</h2><p>{{ experience[0].meta }}</p><p class="home-copy">Studied Classical Tamil verse–commentary representations during a summer internship, 18 May – 16 June 2026.</p></div><a class="page-cta" href="/research">View research record ↗</a></div></section>
 
-			<section class="section panel"><div class="section-label"><span>03</span> Explore</div><div class="pathways"><a href="/research"><span>Research</span><strong>Publications, submissions, shared tasks, and reports.</strong><em>Open page ↗</em></a><a href="/projects"><span>Projects</span><strong>Research tooling and software engineering work.</strong><em>Open page ↗</em></a></div></section>
+			<section class="section panel"><div class="section-label"><span>03</span> Explore</div><div class="pathways"><a href="/research"><span>Research</span><strong>Publications, preprints, shared tasks, and reports.</strong><em>Open page ↗</em></a><a href="/projects"><span>Projects</span><strong>Research tooling and software engineering work.</strong><em>Open page ↗</em></a></div></section>
 
 			<section id="contact" class="contact panel"><p class="section-label"><span>04</span> Contact</p><h2>Let’s talk about research.</h2><a class="contact-mail" :href="`mailto:${profile.email}`">{{ profile.email }} ↗</a></section>
 		</main>

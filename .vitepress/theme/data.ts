@@ -10,7 +10,7 @@ export const profile = {
 	scholar: '',
 	semanticScholar: '',
 	orcid: '',
-	resumeHref: '/research_cv.pdf',
+	resumeHref: '/Amrit_Gopinath_CV.pdf',
 	portrait: '/portrait.jpg',
 };
 
@@ -20,7 +20,7 @@ export const heroStats = [
 	{ value: '3', label: 'Published CLEF task papers' },
 ];
 
-export const researchInterests = ['Multilingual NLP', 'Causal Interpretability', 'MoE Routing', 'Model Introspection', 'Representation Learning', 'Vision-Language Models', 'AI Safety'];
+export const researchInterests = ['Multilingual NLP', 'Causal Interpretability', 'MoE Routing', 'Model Introspection', 'Representation Learning', 'Information Retrieval', 'Vision-Language Models', 'AI Safety'];
 
 export const selectedResearch = [
 	{
@@ -42,7 +42,7 @@ export const selectedResearch = [
 		title: 'Having a State Is Not Knowing It',
 		meta: 'Apart Research Digital Minds Research Sprint · Co-author (equal contribution)',
 		bullets: [
-			'Examined whether language models can report internal decision states and predict how causal interventions change their behavior, using matched external probes, separate counterfactual prediction/scoring passes, and shortcut controls.',
+			'Investigated model introspection through a falsifiable hierarchy separating causal state presence, verbal report, counterfactual intervention prediction, and quantitative self-modeling, using matched external probes and shortcut controls.',
 			'Replicated concept injection in Llama-3.2-3B-Instruct and built a controlled Qwen decision-state benchmark using measured logit-margin shifts. Naive self-report achieved <strong>0.243 macro-F1</strong>, trained native reporting <strong>0.522</strong>, and a matched external residual MLP <strong>1.000 F1</strong> on this benchmark.',
 			'Counterfactual intervention-direction prediction reached <strong>0.695 F1 on 96 held-out base trials</strong>, falling to <strong>0.564</strong> on unseen direction mixtures. Negative response-curve R² did not support quantitative self-modeling.',
 		],
@@ -55,19 +55,19 @@ export const selectedResearch = [
 
 export const publications = [
 	{
-		year: '2026',
+		year: 'Sep 2026',
 		title: 'Vectorizing Classical Tamil: Representation Learning for Verse–Commentary Pairs',
 		role: 'First author',
-		status: 'Submitted',
-		venue: 'ICON 2026',
+		status: 'Preprint',
+		venue: 'arXiv:2609.04755',
 		area: 'Classical Tamil NLP, Representation Learning',
 		bullets: [
 			'Constructed a corpus of <strong>1,262 Classical Tamil verse–commentary (urai) pairs</strong> spanning five source sections and evaluated what neural representations recover beyond lexical overlap.',
-			'Compared recurrent, Transformer, Siamese-style, encoder–decoder, and decoder-only models with controls-first evaluation, including minimal-pair word-order probes.',
+			'Compared recurrent, Transformer, Siamese-style, encoder–decoder, and decoder-only models against lexical, random-data, and constant-output controls; diagnosed inflated canonical correlation and overfitting rather than treating them as evidence of semantic alignment.',
 			'The decoder preferred authentic word order in <strong>107/112 comparisons (95.5%)</strong>, mostly random line reorderings. On <strong>30 held-out rows</strong>, generation scored <strong>0.060 token-F1</strong> versus <strong>0.108</strong> for a constant-word baseline, exposing limited verse-specific generation.',
 		],
 		links: [
-			{ label: 'Paper', href: '/classical-tamil-icon-submission.pdf' },
+			{ label: 'Read on arXiv', href: 'https://arxiv.org/abs/2609.04755' },
 			{ label: 'GitHub', href: 'https://github.com/Amrit828/Classical-Tamil-NLP-Research-Internship' },
 		],
 	},
@@ -208,11 +208,11 @@ export const experience = [
 		meta: 'National Institute of Technology Tiruchirappalli · Department of Computer Applications',
 		bullets: [
 			'Studied what neural models can recover from scarce Classical Tamil verse–commentary data beyond lexical overlap and source-specific patterns, developing recurrent and Transformer encoders, Siamese matching, and generation pipelines under faculty mentorship.',
-			'First author of <strong>“Vectorizing Classical Tamil: Representation Learning for Verse–Commentary Pairs”</strong>, submitted to ICON 2026.',
-			'Evaluated representations and generation against lexical, random-data, and constant-output controls, with held-out and out-of-domain evaluation. On 30 held-out rows, decoder-only generation scored <strong>0.060 token-F1</strong> versus <strong>0.108</strong> for a constant-word baseline.',
+			'First author of <strong>“Vectorizing Classical Tamil: Representation Learning for Verse–Commentary Pairs”</strong>, available as preprint <strong>arXiv:2609.04755</strong>.',
+			'Evaluated representations and generation against lexical, random-data, and constant-output controls, diagnosing inflated canonical correlation and overfitting through held-out and out-of-domain evaluation. On 30 held-out rows, decoder-only generation scored <strong>0.060 token-F1</strong> versus <strong>0.108</strong> for a constant-word baseline.',
 		],
 		links: [
-			{ label: 'Paper', href: '/classical-tamil-icon-submission.pdf' },
+			{ label: 'Read on arXiv', href: 'https://arxiv.org/abs/2609.04755' },
 			{ label: 'GitHub', href: 'https://github.com/Amrit828/Classical-Tamil-NLP-Research-Internship' },
 			{ label: 'Certificate', href: '/nit-internship-certificate.pdf' },
 		],
@@ -252,12 +252,14 @@ export const engineeringProjects = [
 
 export const education = {
 	school: 'Sri Sivasubramaniya Nadar College of Engineering, Chennai',
-	degree: 'B.E. Computer Science and Engineering · Honors track in AI/ML',
-	period: '2024 – 2028 (Expected)',
+	degree: 'B.E. Computer Science and Engineering (Honours, AI/ML)',
+	period: '2024 – Jun 2028 (Expected)',
 	facts: ['CGPA: <strong>9.383 / 10.0</strong> through Semester 4', '<strong>Ranked 1st</strong> in Department through Semester 4'],
 };
 
 export const achievements = [
-	'Yearly GPA award – <strong>2nd position</strong>, Second Year, SSN College of Engineering',
-	'Yearly GPA award – <strong>3rd position</strong>, First Year, SSN College of Engineering',
+	'<strong>Academic scholarship recipient</strong> in both first and second year',
+	'<strong>Research Head</strong>, SSN Netsy Club',
+	'<strong>AI/ML Core Committee</strong>, SSN Coding Club',
+	'<strong>Research Member</strong>, AI Student Chapter, SSN',
 ];
